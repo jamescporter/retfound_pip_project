@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+
+message: >-
+  If you use this packaging/distribution in your research, please cite
+  this software release and also cite the original RETFound work as
+  described in the README.
+
+title: "retfound-unofficial: Python packaging of RETFound for restricted research environments"
+
+authors:
+  - family-names: "Porter"
+    given-names: "James C."
+    orcid: "https://orcid.org/0009-0002-5932-0984"
+
+version: "0.1.0"
+
+doi: "10.5281/zenodo.22129621"
+
+date-released: 2026-04-21
+
+repository-code: "https://github.com/jamescporter/Unofficial_RETFound_pip"
+
+repository-artifact: "https://pypi.org/project/retfound-unofficial/0.1.0/"
+
+license: "CC-BY-NC-4.0"
+
+abstract: >-
+  An unofficial Python packaging and distribution of RETFound designed
+  to enable pip-based installation in restricted and secure research
+  computing environments where direct repository cloning or standard
+  file downloads may be unavailable. This software output represents
+  the packaging and distribution contribution; the underlying RETFound
+  model architecture and original source code are attributed to the
+  original RETFound authors.
+
+keywords:
+  - "RETFound"
+  - "research software"
+  - "Python"
+  - "PyPI"
+  - "retinal imaging"
+  - "foundation model"
+  - "secure research environment"

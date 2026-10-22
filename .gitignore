@@ -132,3 +132,6 @@ dmypy.json
 .pyre/
 
 IDRiD_data
+
+# Local JetBrains / PyCharm project settings
+.idea/
